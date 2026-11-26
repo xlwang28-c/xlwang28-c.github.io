@@ -112,7 +112,7 @@ author_profile: true
 
 <ul>
   
-  <li> Jianyu Xu, Miao Song, <b>Xiao-Lin Wang</b> (2026). An Online State-Dependent Successive Elimination Algorithm for Markovian Bandits, <i>Management Science</i>, under 2nd round revision. [<a href="https://www.researchgate.net/publication/360493826_An_Online_State-Dependent_Successive_Elimination_Algorithm_for_Rested_Bandits">link</a>] </li> 
+  <li> Jianyu Xu, Miao Song, <b>Xiao-Lin Wang</b> (2026). An Online State-Dependent Successive Elimination Algorithm for Markovian Bandits, <i>Management Science</i>, under 3rd round review. [<a href="https://www.researchgate.net/publication/360493826_An_Online_State-Dependent_Successive_Elimination_Algorithm_for_Rested_Bandits">link</a>] </li> 
     
   <li> Qiuzhuang Sun, <u>Peng Liu</u>, Guanjun Wang, <b>Xiao-Lin Wang</b><sup>*</sup> (2026). Data-Integrated Periodic Replacement with Operational Data Analytics (ODA), <i>Production and Operations Management</i>, under 2nd round review. </li>
   

@@ -114,9 +114,9 @@ author_profile: true
   
   <li> Jianyu Xu, Miao Song, <b>Xiao-Lin Wang</b> (2026). An Online State-Dependent Successive Elimination Algorithm for Markovian Bandits, <i>Management Science</i>, under 3rd round review. [<a href="https://www.researchgate.net/publication/360493826_An_Online_State-Dependent_Successive_Elimination_Algorithm_for_Rested_Bandits">link</a>] </li> 
     
-  <li> Qiuzhuang Sun, <u>Peng Liu</u>, Guanjun Wang, <b>Xiao-Lin Wang</b> (2026). Data-Integrated Periodic Replacement with Operational Data Analytics (ODA), <i>Production and Operations Management</i>, under 2nd round review. </li>
+  <li> Qiuzhuang Sun, <u>Peng Liu</u>, Guanjun Wang, <b>Xiao-Lin Wang</b> (2026). Data-Integrated Periodic Replacement with Operational Data Analytics (ODA), <i>Production and Operations Management</i>, under 2nd round revision. </li>
   
-  <li> Junjie Wang, Chenglong Li<sup>*</sup>, <b>Xiao-Lin Wang</b> (2026). A general framework for modeling and monitoring large-scale weighted networks with communities, <i>IISE Transactions</i>, under 2nd round review. </li>
+  <li> Junjie Wang, Chenglong Li<sup>*</sup>, <b>Xiao-Lin Wang</b> (2026). A general framework for modeling and monitoring large-scale weighted networks with communities, <i>IISE Transactions</i>, under 2nd round revision. </li>
   
   <li> <u>Wanqing Cheng</u>, Xiujie Zhao<sup>*</sup>, Jianyu Xu, Zhen He, <b>Xiao-Lin Wang</b> (2026). Warranty and Pricing Policy under Logit Demand Considering Consumer Heterogeneity, <i>IEEE Transactions on Engineering Management</i>, under 3rd round review. </li>  
 

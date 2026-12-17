@@ -34,6 +34,8 @@ author_profile: true
 <h2>Operations and Revenue Management</h2>
 
 <ul>  
+  <li> <u>Wanqing Cheng</u>, Xiujie Zhao<sup>*</sup>, Jianyu Xu, Zhen He, <b>Xiao-Lin Wang</b> (2026). Warranty and Pricing Policy under Logit Demand Considering Consumer Heterogeneity, <i>IEEE Transactions on Engineering Management</i>, forthcoming. </li>  
+  
   <li> Yajing Chen, Yanrong Li<sup>*</sup>, <b>Xiao-Lin Wang</b><sup>*</sup>, Zhi-Sheng Ye (2026). Joint Bundle Design and Pricing for Extended Warranty Providers Servicing Multi-Tier Products, <i>IISE Transactions</i>, 58(11), 1370-1383. [<a href="https://www.tandfonline.com/doi/full/10.1080/24725854.2025.2612181?src=">link</a>] </li>
   
   <li> <b>Xiao-Lin Wang</b>, Chenglong Li, Junjie Wang<sup>*</sup>. (2026). Design and Pricing of Extended Warranty Menus with Reference Effects. <i>European Journal of Operational Research</i>, 328(1), 201-215. [<a href="https://www.sciencedirect.com/science/article/abs/pii/S0377221725004540">link</a>] </li>
@@ -117,8 +119,6 @@ author_profile: true
   <li> Qiuzhuang Sun, <u>Peng Liu</u>, Guanjun Wang, <b>Xiao-Lin Wang</b> (2026). Data-Integrated Periodic Replacement with Operational Data Analytics (ODA), <i>Production and Operations Management</i>, under 2nd round revision. </li>
   
   <li> Junjie Wang, Chenglong Li<sup>*</sup>, <b>Xiao-Lin Wang</b> (2026). A general framework for modeling and monitoring large-scale weighted networks with communities, <i>IISE Transactions</i>, under 2nd round revision. </li>
-  
-  <li> <u>Wanqing Cheng</u>, Xiujie Zhao<sup>*</sup>, Jianyu Xu, Zhen He, <b>Xiao-Lin Wang</b> (2026). Warranty and Pricing Policy under Logit Demand Considering Consumer Heterogeneity, <i>IEEE Transactions on Engineering Management</i>, under 3rd round review. </li>  
 
   <li> Shizhe Peng, Quanchen Liu<sup>*</sup>, Xiyang Hou, <b>Xiao-Lin Wang</b> (2026). Extended Warranty Pricing in the Presence of Consumer Reliability Learning, <i>IISE Transactions</i>, under major revision. </li>
 
